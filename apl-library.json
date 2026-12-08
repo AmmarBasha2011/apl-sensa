@@ -1,0 +1,20 @@
+{
+  "name": "sensa",
+  "package": "sensa",
+  "version": "1.0.0",
+  "title": "مكتبة sensa للغة APL",
+  "description": "مكتبة sensa للغة APL. كلمات عربية للغة APL تلف حزمة sensa.",
+  "entry": "sensa_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sensa"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sensa"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sensa"
+}
